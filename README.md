@@ -4,7 +4,7 @@
   <img src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif" width="100"/>
 </div>
 
-I am a passionate and driven student of Information and Communication Technology at Rangsit University, Thailand, specializing in Data Science, Artificial Intelligence, and Machine Learning. My academic journey is fueled by a desire to translate theoretical knowledge into practical impact.
+I am a passionate and driven a final year student majoring Information and Communication Technology at Rangsit University, Thailand, specializing in Data Science, Artificial Intelligence, and Machine Learning. My academic journey is fueled by a desire to translate theoretical knowledge into practical impact.
 
 
 - 🔭 I’m currently working as a remote AI engineer, contributing to the development of LLM-based chatbots and Burmese language OCR systems.
