@@ -4,12 +4,12 @@
   <img src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif" width="100"/>
 </div>
 
-I am a passionate and driven a final year student majoring Information and Communication Technology at Rangsit University, Thailand, specializing in Data Science, Artificial Intelligence, and Machine Learning. My academic journey is fueled by a desire to translate theoretical knowledge into practical impact.
+I'm a fresh graduate in Information and Communication Technology from Rangsit University, Thailand, specializing in Data Science, Artificial Intelligence, and Machine Learning. My work is driven by a desire to translate theoretical knowledge into practical, trustworthy AI systems which are not just models that perform well, but models whose behavior can actually be verified and relied on.
 
+🔭 I'm currently building and evaluating LLM-based systems and with a growing focus on model reliability, calibration, and evaluation methodology.
+🌱 I'm currently learning MLOps practices to streamline the ML lifecycle from development through deployment and monitoring, and deepening my interest in AI safety and evaluation research.
+👯 I'm looking to connect with people working on AI safety, responsible AI, and AI for social good — I'd love to collaborate with others who care about building systems that can be trusted, not just deployed.
 
-- 🔭 I’m currently working as a remote AI engineer, contributing to the development of LLM-based chatbots and Burmese language OCR systems.
-- 🌱 I’m currently learning the principles and best practices of MLOps to streamline the entire lifecycle of machine learning projects, from development to deployment and monitoring.
-- 👯 I’m looking to work on leveraging AI for social good. I am eager to connect with individuals who share this vision and possess complementary expertise to create impactful technological solutions for real-world challenges.
 - - :mailbox:How to reach me:  [![Linkedin Badge](https://img.shields.io/badge/-Linkedin-blue?style=flat&logo=Linkedin&logoColor=white)](https://www.linkedin.com/in/ppheinakapatrick/)
 
   ---
