@@ -4,7 +4,7 @@
   <img src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif" width="100"/>
 </div>
 
-I'm a fresh graduate in Information and Communication Technology from Rangsit University, Thailand, specializing in Data Science, Artificial Intelligence, and Machine Learning. My work is driven by a desire to translate theoretical knowledge into practical, trustworthy AI systems which are not just models that perform well, but models whose behavior can actually be verified and relied on.
+Fresh graduate in Information and Communication Technology from Rangsit University, Thailand, specializing in Data Science, Artificial Intelligence, and Machine Learning. My work is driven by a desire to translate theoretical knowledge into practical, trustworthy AI systems which are not just models that perform well, but models whose behavior can actually be verified and relied on.
 
 🔭 I'm currently building and evaluating LLM-based systems and with a growing focus on model reliability, calibration, and evaluation methodology.
 🌱 Also learning MLOps practices to streamline the ML lifecycle from development through deployment and monitoring, and deepening my interest in AI safety and evaluation research.
