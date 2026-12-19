@@ -8,7 +8,7 @@ I'm a fresh graduate in Information and Communication Technology from Rangsit Un
 
 🔭 I'm currently building and evaluating LLM-based systems and with a growing focus on model reliability, calibration, and evaluation methodology.
 🌱 Also learning MLOps practices to streamline the ML lifecycle from development through deployment and monitoring, and deepening my interest in AI safety and evaluation research.
-👯 I'm looking to connect with people working on AI safety, responsible AI, and AI for social good — I'd love to collaborate with others who care about building systems that can be trusted, not just deployed.
+👯 I'm looking to connect with people working on AI safety, responsible AI, and AI for social good. I'd love to collaborate with others who care about building systems that can be trusted, not just deployed.
 
 - - :mailbox:How to reach me:  [![Linkedin Badge](https://img.shields.io/badge/-Linkedin-blue?style=flat&logo=Linkedin&logoColor=white)](https://www.linkedin.com/in/ppheinakapatrick/)
 
